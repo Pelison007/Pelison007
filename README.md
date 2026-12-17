@@ -14,7 +14,9 @@ Meu objetivo profissional é atuar no desenvolvimento de jogos. Atualmente, esto
 
 Utilizo este GitHub para compartilhar meus projetos, estudos e evolução como desenvolvedor.
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias e ferramentas em aprendizado
+
+Tecnologias com as quais tive contato durante meus estudos e projetos acadêmicos.
 
 ### Linguagens
 
